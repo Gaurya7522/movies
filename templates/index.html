@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atelier Noire | Premium Fashion Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <div class="logo">Atelier Noire</div>
+        <ul>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#lookbook">Lookbook</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero-content">
+        <p class="subtitle">Couture • Styling • Editorial</p>
+        <h1>Premium Fashion Studio for Modern Luxury Brands</h1>
+        <p>
+          We craft runway-ready looks, studio campaigns, and made-to-measure
+          couture with a timeless aesthetic.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#contact">Book Consultation</a>
+          <a class="btn btn-outline" href="#collections">Explore Collection</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="collections">
+        <div class="section-heading">
+          <p>Curated craftsmanship</p>
+          <h2>Signature Collections</h2>
+        </div>
+        <div class="grid three-cols">
+          <article class="card">
+            <h3>Haute Couture</h3>
+            <p>
+              Hand-finished gowns, luxury tailoring, and custom silhouettes made
+              for red carpets and destination events.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Studio Essentials</h3>
+            <p>
+              Premium ready-to-wear pieces for editorial shoots, press events,
+              and modern seasonal wardrobes.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Bridal Atelier</h3>
+            <p>
+              Bespoke bridal styling with personal fittings, premium fabrics, and
+              exclusive accessories.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section dark" id="services">
+        <div class="section-heading">
+          <p>Elevated studio support</p>
+          <h2>Premium Services</h2>
+        </div>
+        <div class="grid two-cols">
+          <article>
+            <h3>Creative Direction</h3>
+            <p>
+              End-to-end visual strategy for campaigns, lookbooks, and social
+              storytelling.
+            </p>
+          </article>
+          <article>
+            <h3>Wardrobe Styling</h3>
+            <p>
+              Personal styling sessions and brand-forward outfit curation for
+              individuals and teams.
+            </p>
+          </article>
+          <article>
+            <h3>Private Fittings</h3>
+            <p>
+              One-on-one appointments for measurements, fabric selection, and
+              premium finishing.
+            </p>
+          </article>
+          <article>
+            <h3>Global Shipping</h3>
+            <p>
+              White-glove packaging and worldwide delivery for custom and
+              seasonal collections.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="lookbook">
+        <div class="section-heading">
+          <p>Season 2026</p>
+          <h2>Digital Lookbook</h2>
+        </div>
+        <div class="lookbook">
+          <div class="lookbook-card">Monochrome Power</div>
+          <div class="lookbook-card">Silk Drape Evening</div>
+          <div class="lookbook-card">Structured Street Luxe</div>
+          <div class="lookbook-card">Modern Bridal Minimal</div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div>
+          <p>Start your premium project</p>
+          <h2>Book a Studio Session</h2>
+          <p>
+            Share your vision and our creative team will contact you within 24
+            hours.
+          </p>
+        </div>
+        <form class="contact-form">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Email Address" required />
+          <input type="text" placeholder="Brand / Occasion" />
+          <textarea rows="4" placeholder="Tell us about your project"></textarea>
+          <button type="submit" class="btn btn-primary">Send Request</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Atelier Noire. Premium Fashion Studio. All rights reserved.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  </body>
+</html>
